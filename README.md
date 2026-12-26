@@ -15,12 +15,14 @@
 
 ## 安装
 
+这是 Frank0200 的个人学习 Fork。以下三种安装方式均从本副本读取。原作归南鸢（nuyoah）所有，请保留 [LICENSE](LICENSE) 和 [SOURCE.md](SOURCE.md)。
+
 > 请务必**整包安装**，保留 `references/` 与 `scripts/` 目录；只复制单个 [SKILL.md](SKILL.md) 会缺失它按需引用的导演规则与校验脚本。
 
 ### 方式一：通过 Skills CLI 一键安装（推荐）
 
 ```bash
-npx skills add nuyoah-ai-works/kling45-anime-director -g -y
+npx skills add Frank0200/kling45-anime-director -g -y
 ```
 
 ### 方式二：在 Codex 中对话安装
@@ -28,13 +30,13 @@ npx skills add nuyoah-ai-works/kling45-anime-director -g -y
 将下面这段话发给具备本地文件能力的 Codex：
 
 ```text
-使用 $skill-installer，从 https://github.com/nuyoah-ai-works/kling45-anime-director 安装仓库根目录的 Skill，安装名称设为 kling45-anime-director。如果已有同名版本，先告诉我，不要直接覆盖。
+使用 $skill-installer，从 https://github.com/Frank0200/kling45-anime-director 安装仓库根目录的 Skill，安装名称设为 kling45-anime-director。如果已有同名版本，先告诉我，不要直接覆盖。
 ```
 
 ### 方式三：手动克隆安装
 
 ```bash
-git clone https://github.com/nuyoah-ai-works/kling45-anime-director.git ~/.agents/skills/kling45-anime-director
+git clone https://github.com/Frank0200/kling45-anime-director.git ~/.agents/skills/kling45-anime-director
 ```
 
 使用 Claude Code、Codex 或 Antigravity 等支持 Agent Skills 的宿主时，也可放入对应宿主的个人 `skills/` 目录（确保路径形如 `<skills-dir>/kling45-anime-director/SKILL.md`，不要多套一层目录）。
@@ -63,7 +65,7 @@ git clone https://github.com/nuyoah-ai-works/kling45-anime-director.git ~/.agent
 ## 目录结构与本地验证
 
 - [SKILL.md](SKILL.md)：主流程入口（接住委托、首尾帧判断、80/20 构思剪辑、专业模块路由、交锋摄影与交付自检）
-- `references/`：44 份按需加载的专项导演参考（九段分镜、剧本故事流、动作可读性、剧场版交锋、跨媒介特效库、2D/2.5D 核心词表、MJ v9 首帧经验等）
+- `references/`：43 份按需加载的专项导演参考（九段分镜、剧本故事流、动作可读性、剧场版交锋、跨媒介特效库、2D/2.5D 核心词表、MJ v9 首帧经验等）
 - `scripts/`：零第三方依赖的提示词终检、MJ v9 首帧校验组装、特效词库检索与盲测辅助脚本
 - [evals/README.md](evals/README.md) 与 `tests/`：维护分级说明、创作盲测题库与自动化单元测试
 
